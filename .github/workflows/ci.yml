@@ -11,7 +11,7 @@ jobs:
           node-version-file: .nvmrc
       - run: npm ci
       - run: npm test
-box:
+  box:
     needs: test
     runs-on: ubuntu-latest
     timeout-minutes: 10
